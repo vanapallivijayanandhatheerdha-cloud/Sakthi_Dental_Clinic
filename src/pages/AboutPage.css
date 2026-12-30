@@ -1,0 +1,167 @@
+.about-bio-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 3.5rem;
+  align-items: start;
+}
+
+.about-portrait-wrap {
+  position: sticky;
+  top: calc(var(--header-height) + 1.5rem);
+}
+
+.about-portrait-frame {
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  border: 6px solid #ffffff;
+  background: var(--bg-lavender-tint);
+}
+
+.about-portrait-frame img {
+  width: 100%;
+  aspect-ratio: 4 / 4.4;
+  object-fit: cover;
+  object-position: top;
+}
+
+.about-portrait-caption {
+  margin-top: 1rem;
+  background: var(--bg-lavender-soft);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1rem 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  color: var(--lavender-deep);
+}
+
+.about-portrait-caption strong {
+  display: block;
+  color: var(--text-primary);
+  font-size: 1.02rem;
+}
+
+.about-portrait-caption span {
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+}
+
+.about-bio-content h2 {
+  font-size: clamp(1.65rem, 2.8vw, 2.2rem);
+  margin-bottom: 1.25rem;
+}
+
+.bio-paragraphs {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  color: var(--text-secondary);
+  font-size: 1.02rem;
+}
+
+/* Vision & Mission */
+.vision-mission-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.vm-card {
+  background: #ffffff;
+  border-radius: var(--radius-lg);
+  padding: 2.35rem;
+  border: 1px solid var(--border-card);
+  box-shadow: var(--shadow-sm);
+}
+
+.vm-card h3 {
+  font-size: 1.4rem;
+  margin: 1.15rem 0 0.8rem;
+}
+
+.vm-card p {
+  color: var(--text-secondary);
+  font-size: 0.98rem;
+  line-height: 1.75;
+}
+
+/* Doctors Grid */
+.doctors-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.35rem;
+}
+
+.doctor-card {
+  background: #ffffff;
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  border: 1px solid var(--border-card);
+  box-shadow: var(--shadow-xs);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.doctor-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: rgba(109, 74, 255, 0.25);
+}
+
+.doctor-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, var(--bg-lavender-tint), var(--bg-pink-tint));
+  color: var(--lavender-deep);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.doctor-info h3 {
+  font-size: 1.08rem;
+  margin-bottom: 0.25rem;
+}
+
+.doctor-role {
+  display: inline-block;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--lavender-deep);
+  background: var(--bg-lavender-soft);
+  padding: 0.22rem 0.65rem;
+  border-radius: var(--radius-pill);
+}
+
+@media (max-width: 960px) {
+  .about-bio-grid {
+    grid-template-columns: 1fr;
+    gap: 2.25rem;
+  }
+
+  .about-portrait-wrap {
+    position: static;
+    max-width: 440px;
+    margin: 0 auto;
+  }
+
+  .vision-mission-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .doctors-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .doctors-grid {
+    grid-template-columns: 1fr;
+  }
+}

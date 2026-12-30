@@ -1,0 +1,117 @@
+.faq-container {
+  max-width: 860px;
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.faq-item {
+  background: #ffffff;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--border-card);
+  box-shadow: var(--shadow-xs);
+  overflow: hidden;
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.faq-item.open {
+  border-color: rgba(109, 74, 255, 0.35);
+  box-shadow: var(--shadow-sm);
+}
+
+.faq-trigger {
+  width: 100%;
+  padding: 1.25rem 1.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  text-align: left;
+  background: transparent;
+}
+
+.faq-q-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.95rem;
+}
+
+.faq-num {
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  background: var(--bg-lavender-soft);
+  color: var(--lavender-deep);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.85rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.faq-item.open .faq-num {
+  background: var(--lavender-primary);
+  color: #ffffff;
+}
+
+.faq-question {
+  font-family: var(--font-heading);
+  font-size: 1.06rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.faq-chevron {
+  color: var(--lavender-primary);
+  flex-shrink: 0;
+  transition: transform 0.25s ease;
+}
+
+.faq-item.open .faq-chevron {
+  transform: rotate(180deg);
+}
+
+.faq-panel {
+  padding: 0 1.4rem 1.35rem 4.1rem;
+  color: var(--text-secondary);
+  font-size: 0.97rem;
+  line-height: 1.72;
+}
+
+.faq-cta-box {
+  margin-top: 3rem;
+  background: linear-gradient(135deg, var(--bg-lavender-soft) 0%, var(--bg-pink-soft) 100%);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.faq-cta-box h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.2rem;
+}
+
+.faq-cta-box p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 600px) {
+  .faq-trigger {
+    padding: 1.05rem 1.1rem;
+  }
+
+  .faq-panel {
+    padding: 0 1.1rem 1.15rem 1.1rem;
+  }
+}

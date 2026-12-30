@@ -1,0 +1,103 @@
+.privacy-container {
+  max-width: 880px;
+}
+
+.privacy-card {
+  background: #ffffff;
+  border-radius: var(--radius-lg);
+  padding: 2.75rem 3rem;
+  border: 1px solid var(--border-card);
+  box-shadow: var(--shadow-sm);
+}
+
+.privacy-top-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.55rem 1rem;
+  border-radius: var(--radius-pill);
+  background: var(--bg-lavender-soft);
+  color: var(--lavender-deep);
+  font-size: 0.88rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+}
+
+.privacy-section {
+  padding-bottom: 1.75rem;
+  margin-bottom: 1.75rem;
+  border-bottom: 1px solid rgba(109, 74, 255, 0.08);
+}
+
+.privacy-section:last-child {
+  padding-bottom: 0;
+  margin-bottom: 0;
+  border-bottom: none;
+}
+
+.privacy-section h2 {
+  font-size: 1.32rem;
+  margin-bottom: 0.75rem;
+  color: var(--text-primary);
+}
+
+.privacy-section h3 {
+  font-size: 1.02rem;
+  margin: 1rem 0 0.55rem;
+  color: var(--text-primary);
+}
+
+.privacy-section p {
+  color: var(--text-secondary);
+  font-size: 0.98rem;
+  margin-bottom: 0.75rem;
+}
+
+.privacy-bullets {
+  list-style: disc;
+  padding-left: 1.4rem;
+  margin: 0.5rem 0 1rem;
+  color: var(--text-secondary);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.privacy-contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+  background: var(--bg-lavender-soft);
+  padding: 1.25rem 1.4rem;
+  border-radius: var(--radius-md);
+}
+
+.privacy-contact-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  color: var(--text-primary);
+  font-size: 0.96rem;
+}
+
+.privacy-contact-list svg {
+  color: var(--lavender-primary);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.privacy-contact-list a {
+  color: var(--lavender-deep);
+  font-weight: 600;
+}
+
+.privacy-contact-list a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+  .privacy-card {
+    padding: 1.75rem 1.35rem;
+  }
+}
